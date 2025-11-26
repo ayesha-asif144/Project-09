@@ -1,0 +1,38 @@
+body{background-image: url(./glitter-hearts.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+img{
+    width: 800px ;
+    border-radius: 5%;
+}
+.container{
+    justify-content: center;
+    display: flex;
+    margin-top: 800px;
+}
+.wishes{
+    background-color: rgba(216, 122, 138, 0.692);
+    padding: 200px;
+    margin-left: 30px;
+    border-radius: 3%;
+}
+h1{
+    font-family: cursive;
+    font-size: 70px;
+    color:rgb(143, 24, 43);
+    
+}
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+}
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    padding-top: 40px;
+}
+:hover{
+    filter: none;
+}
